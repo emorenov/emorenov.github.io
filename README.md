@@ -1,4 +1,4 @@
-# Hi, I'm Eduardo 👋
+# Hello There 👋
 
 Welcome to my GitHub profile!
 
